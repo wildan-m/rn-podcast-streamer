@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Podcast Streamer",
+    "slug": "podcast-streamer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D1117"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.podcaststreamer.app",
+      "infoPlist": {
+        "UIBackgroundModes": ["audio"]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0D1117"
+      },
+      "package": "com.podcaststreamer.app"
+    },
+    "plugins": [
+      [
+        "react-native-track-player",
+        {
+          "capabilities": [
+            "play",
+            "pause",
+            "stop",
+            "skipToNext",
+            "skipToPrevious",
+            "seekTo"
+          ]
+        }
+      ]
+    ]
+  }
+}
